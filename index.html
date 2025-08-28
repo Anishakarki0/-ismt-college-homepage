@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISMT College</title>
+  <style>
+    :root{
+      --brand:#002855;
+      --accent:#ffcc00;
+      --bg:#f8fafc;
+      --text:#222;
+    }
+    *{box-sizing:border-box; margin:0; padding:0}
+    body{
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background:var(--bg); color:var(--text);
+      line-height:1.6;
+    }
+    header{
+      background:linear-gradient(135deg, var(--brand), #004080);
+      color:#fff; padding:16px 24px;
+      display:flex; align-items:center; gap:14px;
+      box-shadow:0 4px 16px rgba(0,0,0,0.15);
+    }
+    header img{
+      height:64px; width:64px; border-radius:50%;
+      background:#fff; padding:6px; object-fit:cover;
+      transition:transform 0.3s;
+    }
+    header img:hover{transform:rotate(5deg) scale(1.05);}
+    header h1{font-size:1.6rem; letter-spacing:1px; margin:0;}
+    
+    nav{
+      display:flex; justify-content:center;
+      background:#fff; border-bottom:2px solid #eee;
+      position:sticky; top:0; z-index:1000;
+    }
+    nav .links{display:flex; gap:12px; flex-wrap:wrap; padding:8px;}
+    nav a{
+      color:var(--brand); padding:10px 18px;
+      text-decoration:none; font-weight:600; border-radius:6px;
+      transition:all 0.3s;
+    }
+    nav a:hover{
+      background:var(--brand); color:#fff;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+    
+    .hero {
+  position: relative;
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+  background: url('Screenshot 2025-08-27 144153.png') no-repeat center center/cover; /* 🔹 your image here */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,40,85,0.6); /* dark blue overlay */
+}
+
+.hero .overlay {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+    
+    .container{max-width:1150px; margin:40px auto; padding:0 18px;}
+    .grid{display:grid; gap:22px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+    
+    .card{
+      background:#fff; padding:22px; border-radius:14px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      transition:transform 0.3s, box-shadow 0.3s;
+      position:relative; overflow:hidden;
+    }
+    .card::before{
+      content:""; position:absolute; inset:0;
+      background:linear-gradient(135deg, var(--accent), transparent);
+      opacity:0; transition:opacity 0.3s;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+      box-shadow:0 12px 28px rgba(0,0,0,0.12);
+    }
+    .card:hover::before{opacity:0.1;}
+    .card h3{color:var(--brand); margin-bottom:8px;}
+    
+    .two-col{
+      display:grid; grid-template-columns:1fr 360px;
+      gap:28px; align-items:start;
+    }
+    .info{
+      background:#fff; padding:24px; border-radius:14px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      transition:transform 0.3s;
+    }
+    .info:hover{transform:translateY(-4px);}
+    .info h2,.info h3{color:var(--brand);}
+    
+    footer{
+      background:linear-gradient(135deg,var(--brand),#001533);
+      color:#fff; text-align:center;
+      padding:20px; margin-top:50px; font-size:0.95rem;
+    }
+    
+    @media (max-width:900px){.two-col{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="image.png" alt="ISMT College logo">
+    <h1>ISMT College</h1>
+  </header>
+
+  <nav>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#admissions">Admissions</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+  <div class="overlay">
+    <h2>Welcome to ISMT College</h2>
+    <p>Providing quality education since 2010 — Programs from Bachelor to Master level.</p>
+  </div>
+</section>
+
+
+    <section class="container" id="about">
+      <div class="two-col">
+        <div class="info">
+          <h2>About ISMT</h2>
+          <p><strong>ISMT College</strong> is dedicated to providing internationally recognized higher education. 
+          Our mission is to develop skilled graduates ready to succeed in the global workplace.</p>
+          <ul>
+            <li>Internationally accredited programs</li>
+            <li>Practical learning and industry linkages</li>
+            <li>Student support and career guidance</li>
+          </ul>
+        </div>
+
+        <aside class="info">
+          <h3>Quick Facts</h3>
+          <p><strong>Established:</strong> 2010</p>
+          <p><strong>Programs:</strong> Bachelor &amp; Master</p>
+          <p><strong>Location:</strong> Kathmandu, Nepal</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container" id="courses">
+      <h2 style="text-align:center;color:var(--brand)">Programs & Courses</h2>
+      <div class="grid" style="margin-top:22px;">
+        <div class="card">
+          <h3>BSc (Hons) Computer Systems Engineering (IT)</h3>
+          <p>Focus on IT systems, networking, and software development.</p>
+        </div>
+        <div class="card">
+          <h3>BA (Hons) Business and Management (BBA)</h3>
+          <p>Comprehensive study of business, leadership, and management practices.</p>
+        </div>
+        <div class="card">
+          <h3>BSc (Hons) International Tourism and Hospitality Management (BHM)</h3>
+          <p>Specialized program in tourism, hospitality, and service industry skills.</p>
+        </div>
+        <div class="card">
+          <h3>BSc (Hons) Computer Science (Subject to Approval)</h3>
+          <p>Advanced study of programming, databases, and emerging technologies.</p>
+        </div>
+        <div class="card">
+          <h3>BSc (Hons) Cyber Security and Digital Forensics</h3>
+          <p>Learn cyber defense, security operations, and digital forensics investigation.</p>
+        </div>
+        <div class="card">
+          <h3>Master of Business Administration (MBA)</h3>
+          <p>Develop strategic leadership and advanced business management skills.</p>
+        </div>
+        <div class="card">
+          <h3>MSc Computing (Subject to Approval)</h3>
+          <p>Postgraduate program in advanced computing and research areas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="admissions" style="margin-top:28px;">
+      <h2 style="color:var(--brand); text-align:center">Admissions</h2>
+      <div class="grid" style="margin-top:16px;">
+        <div class="card">
+          <h3>How to Apply</h3>
+          <p>Submit the application form with academic transcripts and required documents. 
+             Entrance test or interview may apply depending on the program.</p>
+        </div>
+        <div class="card">
+          <h3>Scholarships</h3>
+          <p>Merit and need-based scholarships available for deserving students.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ISMT College | All rights reserved</p>
+  </footer>
+</body>
+</html>
